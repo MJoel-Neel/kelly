@@ -1,0 +1,17 @@
+@keyframes borderA{
+from{
+    width: 0%;
+}
+to{
+    width: 30px;
+}
+}
+
+@keyframes opacityA{
+from{
+    opacity: 0;
+}
+to{
+    opacity: 1;
+}
+}
