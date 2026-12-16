@@ -33,7 +33,16 @@ window.SITE_DATA = {
       organization: "Unlock Express Paris",
       location: "Paris",
       description: "Participation à la réalisation d’interfaces web responsives et à l’ajout d’animations côté interface.",
-      tags: ["HTML5", "CSS3", "JavaScript"]
+      tags: ["HTML5", "CSS3", "JavaScript", "Astro", "Web3Forms"]
+    },
+    {
+      period: "04 mai — 26 juin 2026",
+      title: "Stagiaire Technicien Informatique & Électronique",
+      organization: "ATS",
+      location: "Cotonou, LI, Benin",
+      description: `Conception et programmation de prototypes de contrôle automatisé à l'aide
+                    de microcontrôleurs Arduino`,
+      tags: ["Circuits imprimés", "Sertissage", "Cartes perforées", "Arduino"]
     }
   ],
   education: [
@@ -42,14 +51,16 @@ window.SITE_DATA = {
       title: "BTS Services Informatiques aux Organisations",
       organization: "Aurlom BTS+",
       location: "Paris",
-      description: "Deuxième année — option SLAM (Solutions Logicielles et Applications Métiers)."
+      description: `Modules clés : Développement Fullstack, Systèmes de Gestion de Bases de Données,
+Cybersécurité, Gestion de projet, Algorithmique & Programmation`
     },
     {
-      period: "Diplôme obtenu",
-      title: "Diplôme antérieur",
-      organization: "Diplôme étranger — correspondance ENIC-NARIC obtenue",
-      location: "",
-      description: "Intitulé et établissement à compléter dans cette configuration si vous souhaitez les afficher."
+      period: "2024 — Diplôme obtenu",
+      title: "Diplôme de Technicien en Installation et Maintenance en Informatique",
+      organization: "EPS Saint Jean Bosco",
+      location: "Cotonou, LI, Benin",
+      description: `Modules clés : Maintenance Hardware, Systèmes et Réseaux, Architecture des
+Ordinateurs, Optimisation de poste, Sauvegarde de données`
     }
   ],
   projects: [

@@ -265,7 +265,7 @@ img, svg {
 .hero h1 {
   max-width: 720px;
   margin: 20px 0 18px;
-  font-size: clamp(3.2rem, 7.3vw, 6.6rem);
+  font-size: clamp(3.2rem, 6.6vw, 5.6rem);
   line-height: .98;
   letter-spacing: -.075em;
   font-weight: 800;
