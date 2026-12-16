@@ -36,7 +36,7 @@ window.SITE_DATA = {
       tags: ["HTML5", "CSS3", "JavaScript", "Astro", "Web3Forms"]
     },
     {
-      period: "04 mai — 26 juin 2026",
+      period: "juin 2022 — juillet 2022",
       title: "Stagiaire Technicien Informatique & Électronique",
       organization: "ATS",
       location: "Cotonou, LI, Benin",
